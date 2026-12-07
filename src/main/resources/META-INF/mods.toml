@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="jjs"
+version="2.0.0"
+displayName="Jujutsu Shenanigans (JJS)"
+description='''
+A Jujutsu Shenanigans-style combat mod: 12 techniques, 6 abilities each (4 moves, an R ultimate and a domain/special),
+cursed energy, Black Flash, Reverse Cursed Technique, domain expansions and procedural animations.
+'''
+
+[[dependencies.jjs]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.jjs]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
